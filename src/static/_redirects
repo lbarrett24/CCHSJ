@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects — https://developers.cloudflare.com/pages/configuration/redirects/
+# Keeps old Google Sites-style links working.
+/home        /                          301
+/about-us    /about/                    301
+/about-us/   /about/                    301
+/statistics  /learn-more/statistics/    301
+/learn-more  /learn-more/statistics/    301
+/learn-more/ /learn-more/statistics/    301
