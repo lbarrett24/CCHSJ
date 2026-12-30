@@ -6,7 +6,7 @@ A free web version of Secret Hitler for 5 to 10 players, each on their own phone
 
 1. Get these files onto the `main` branch.
 2. Open **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-3. After a minute or so the site is at `https://<your-username>.github.io/<repo-name>/`.
+3. After a minute or so the site is at `https://<your-username>.github.io/<repo-name>/`. This copy is at <https://lbarrett24.github.io/CCHSJ/>.
 
 GitHub Pages needs a public repository unless you have a paid GitHub plan.
 
